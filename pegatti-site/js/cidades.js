@@ -1,0 +1,2 @@
+// Lista das cidades atendidas. Para adicionar ou tirar uma cidade, edite aqui.
+var cidades=["Francisco Beltrão","Pato Branco","Ampére","Santa Isabel do Oeste","Realeza","Planalto","Capanema","Pérola d'Oeste","Boa Vista da Caroba","Flor da Serra do Sul","Barracão","Dionísio Cerqueira","Bom Jesus do Sul","Santo Antônio do Sudoeste","Pranchita","Pinhal de São Bento","Verê","Itapejara d'Oeste","São João","Chopinzinho","Nova Esperança do Sudoeste","Nova Prata do Iguaçu","Salto do Lontra","Boa Esperança do Sudoeste","Cruzeiro do Iguaçu"];

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <title>Pegatti Fretes – Fretes no Sudoeste do Paraná</title>
+  <meta name="description" content="Pegatti Fretes: fretes e entregas em 25 cidades do Sudoeste do Paraná. Peça seu orçamento pelo WhatsApp.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,700;1,800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="header">
+    <div class="container header__inner">
+
+      <!-- Logo. Para usar a imagem original, troque o <svg> por <img class="logo" src="img/logo.png" alt="Pegatti Fretes"> -->
+      <a href="#topo" aria-label="Pegatti Fretes">
+        <svg class="logo" viewBox="0 0 330 70" role="img" aria-label="Pegatti Fretes">
+          <path d="M8 56 L14 12 Q15 6 21 6 L282 6 L277 52 L283 52 L286 20 Q287 16 291 16 L309 16 L312 52 L309 60 L8 60 Z"
+                fill="none" stroke="#ffd22e" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="40" cy="60" r="9" fill="#0d1117" stroke="#ffd22e" stroke-width="4"/>
+          <circle cx="283" cy="60" r="9" fill="#0d1117" stroke="#ffd22e" stroke-width="4"/>
+          <text x="26" y="42" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-style="italic"
+                font-size="31" fill="#fff" letter-spacing="1">PEGATTI</text>
+          <rect x="165" y="49" width="70" height="20" fill="#0d1117"/>
+          <text x="170" y="65" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-style="italic"
+                font-size="14" fill="#fff">FRETES</text>
+        </svg>
+      </a>
+
+      <div class="header__actions">
+        <nav class="nav">
+          <a class="nav__link" href="#solucao">Por que a Pegatti</a>
+          <a class="nav__link" href="#cidades">Cidades</a>
+          <a class="nav__link" href="#sobre">Sobre nós</a>
+          <a class="nav__link" href="#contato">Contato</a>
+        </nav>
+        <a class="btn btn--small" href="#orcamento">Pedir orçamento</a>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main id="topo">
+
+    <!-- ==================== INÍCIO ==================== -->
+    <section class="section hero">
+      <div class="container">
+        <h1 class="hero__title">Frete no Sudoeste do Paraná com quem <em class="accent">conhece</em> o caminho.</h1>
+        <p class="lead">Há 3 anos entregando com qualidade, agilidade e comprometimento em 25 cidades da região.</p>
+        <a class="btn hero__button" href="#orcamento">Quero saber o valor do meu frete</a>
+
+        <div class="pillars">
+          <div class="pillar">
+            <h3 class="pillar__title">Entrega ágil</h3>
+            <p class="pillar__text">Rotas que conhecemos de cor, para sua carga chegar no prazo combinado.</p>
+          </div>
+          <div class="pillar">
+            <h3 class="pillar__title">Carga cuidada</h3>
+            <p class="pillar__text">Cada entrega é tratada como se fosse a nossa, do carregamento ao destino.</p>
+          </div>
+          <div class="pillar">
+            <h3 class="pillar__title">Valor claro</h3>
+            <p class="pillar__text">Você sabe quanto vai pagar antes de fechar, sem surpresa no final.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa amarela com as cidades (preenchida pelo js/main.js) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee"></div>
+    </div>
+
+
+    <!-- ==================== PROBLEMA ==================== -->
+    <section class="section" id="problema">
+      <div class="container">
+        <h2 class="title">Frete não deveria ser <em class="accent">dor de cabeça.</em></h2>
+        <p class="lead">Quem precisa enviar carga na região costuma enfrentar os mesmos problemas.</p>
+
+        <div class="problems">
+          <div class="problem">
+            <h3 class="problem__title">Prazo que ninguém garante.</h3>
+            <p class="problem__text">Você combina um dia e a entrega chega quando dá.</p>
+          </div>
+          <div class="problem">
+            <h3 class="problem__title">Preço só no fim.</h3>
+            <p class="problem__text">O valor muda depois do carregamento e estoura o seu custo.</p>
+          </div>
+          <div class="problem">
+            <h3 class="problem__title">Ninguém responde.</h3>
+            <p class="problem__text">Você pergunta onde está a carga e fica sem resposta.</p>
+          </div>
+          <div class="problem">
+            <h3 class="problem__title">Frete longe de casa.</h3>
+            <p class="problem__text">Transportadoras de fora não conhecem as estradas e as cidades pequenas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== SOLUÇÃO ==================== -->
+    <section class="section section--alt" id="solucao">
+      <div class="container split">
+
+        <div>
+          <h2 class="title">É aqui que a <em class="accent">Pegatti</em> entra.</h2>
+          <p class="lead">Uma transportadora local, com atendimento direto e foco no seu prazo.</p>
+
+          <div class="stats">
+            <div class="stat"><b class="stat__number">3</b><span class="stat__label">anos de mercado</span></div>
+            <div class="stat"><b class="stat__number">2500+</b><span class="stat__label">entregas feitas</span></div>
+            <div class="stat"><b class="stat__number">25</b><span class="stat__label">cidades atendidas</span></div>
+          </div>
+        </div>
+
+        <ul class="checks">
+          <li class="check">Atendemos <strong>25 cidades</strong> do Sudoeste do Paraná.</li>
+          <li class="check">Você recebe o <strong>valor do frete</strong> antes de fechar.</li>
+          <li class="check">Falamos com você pelo <strong>WhatsApp</strong>, direto com a equipe.</li>
+          <li class="check">Entregamos para <strong>empresas e pessoas</strong>, cargas pequenas e grandes.</li>
+        </ul>
+
+      </div>
+    </section>
+
+
+    <!-- ==================== ORÇAMENTO ==================== -->
+    <section class="section" id="orcamento">
+      <div class="container split">
+
+        <div>
+          <h2 class="title">Seu próximo passo é <em class="accent">uma conversa.</em></h2>
+
+          <div class="steps">
+            <div class="step">
+              <h3 class="step__title">Conte o que vai enviar</h3>
+              <p class="step__text">Preencha a cidade de saída, o destino e a carga.</p>
+            </div>
+            <div class="step">
+              <h3 class="step__title">Receba o valor</h3>
+              <p class="step__text">Nossa equipe responde no WhatsApp com preço e prazo.</p>
+            </div>
+            <div class="step">
+              <h3 class="step__title">Feche e despache</h3>
+              <p class="step__text">Combinou? A Pegatti busca e entrega a sua carga.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário: o js/main.js monta a mensagem e abre o WhatsApp -->
+        <form class="form" id="form-orcamento">
+          <h3 class="form__title">Peça seu orçamento</h3>
+
+          <label class="form__label" for="origem">Cidade de saída</label>
+          <input class="form__field" id="origem" placeholder="Ex.: Francisco Beltrão" required>
+
+          <label class="form__label" for="destino">Cidade de destino</label>
+          <select class="form__field" id="destino" required>
+            <option value="">Escolha a cidade</option>
+          </select>
+
+          <label class="form__label" for="carga">O que você vai enviar?</label>
+          <input class="form__field" id="carga" placeholder="Ex.: 10 caixas, 1 geladeira" required>
+
+          <button class="btn form__submit" type="submit">Enviar pelo WhatsApp</button>
+          <p class="form__note">
+            Ao enviar, você abre o WhatsApp e compartilha esses dados com a Pegatti para receber o orçamento.
+            Veja a <a href="#privacidade">política de privacidade</a>.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+
+    <!-- ==================== CIDADES ==================== -->
+    <section class="section section--alt" id="cidades">
+      <div class="container">
+        <h2 class="title">Onde a Pegatti <em class="accent">atua.</em></h2>
+        <p class="lead">Presente nas principais cidades do Sudoeste do Paraná. Procure a sua.</p>
+
+        <input class="search" id="busca" type="search" placeholder="Buscar cidade" aria-label="Buscar cidade">
+
+        <!-- Preenchida pelo js/main.js com as cidades de js/cidades.js -->
+        <ul class="pills" id="lista-cidades"></ul>
+
+        <p class="empty" id="sem-resultado">Não encontramos essa cidade na lista. Fale conosco, talvez possamos atender.</p>
+      </div>
+    </section>
+
+
+    <!-- ==================== SOBRE NÓS ==================== -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <h2 class="title">Quem é a <em class="accent">Pegatti.</em></h2>
+        <p class="lead">Uma empresa fundada com propósito, crescida com valores e reconhecida pelo bom atendimento nas entregas.</p>
+
+        <div class="about">
+          <div class="about__card">
+            <h3 class="about__title">Nossa história</h3>
+            <p class="about__text">Fundada para transformar o setor de fretes, crescemos com valores sólidos e foco total no cliente.</p>
+          </div>
+          <div class="about__card">
+            <h3 class="about__title">Missão</h3>
+            <p class="about__text">Oferecer as melhores entregas, com agilidade, confiança e resultados concretos.</p>
+          </div>
+          <div class="about__card">
+            <h3 class="about__title">Visão</h3>
+            <p class="about__text">Ser a referência do setor, ampliando nossa presença em todo o Sul do Paraná.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== CONTATO ==================== -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <h2 class="title">Vamos <em class="accent">conversar?</em></h2>
+        <p class="lead">Fale com a nossa equipe e descubra o valor do seu frete.</p>
+
+        <div class="contact__info">
+          <a class="contact__link" href="tel:+5546988316376">(46) 98831-6376</a>
+          <a class="contact__link" href="mailto:contato@pegatti.com.br">contato@pegatti.com.br</a>
+          <span>Seg a Sex, 8h às 18h</span>
+        </div>
+
+        <a class="btn" href="https://wa.me/5546988316376" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </section>
+
+
+    <!-- ==================== PRIVACIDADE ==================== -->
+    <section class="section section--alt" id="privacidade">
+      <div class="container">
+        <h2 class="title">Privacidade</h2>
+        <p class="legal">
+          Este site não usa cookies nem ferramentas de rastreamento. Os dados do formulário de orçamento
+          (cidade de saída, destino e carga) não ficam salvos no site: eles vão em uma mensagem que você mesmo
+          envia pelo WhatsApp. A Pegatti usa essas informações e o seu número de telefone só para responder
+          ao orçamento e realizar o frete.
+        </p>
+        <p class="legal">
+          Você pode pedir acesso, correção ou exclusão dos seus dados pelo e-mail contato@pegatti.com.br,
+          conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018). As fontes de letra são carregadas do Google Fonts.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <!-- Troque pelo CNPJ e pelo endereço reais -->
+      <span>Pegatti Fretes · CNPJ 00.000.000/0001-00 · Endereço da empresa, Cidade, PR</span>
+      <span>© 2026 Pegatti. Todos os direitos reservados. <a href="#privacidade">Privacidade</a></span>
+    </div>
+  </footer>
+
+  <script src="js/cidades.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
